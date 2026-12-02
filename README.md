@@ -241,7 +241,7 @@ It's probably bad to play teams ranked worse than #300. You get about 0.01 credi
 
 ![Performance of selected coaches hired in 2017-18](/performance_coachhired_selected/CoachTeamResults2018_selected.png)
 
-[Code to make performance charts](/Performance%20Charts.py)
+[Code to make performance charts](/Performance_Charts.py)
 
 See more graphs for coach performance by year hired: [all coaches](/performance_coachhired_full) or [without small conferences or interim coaches](/performance_coachhired_selected).
 
