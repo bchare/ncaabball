@@ -128,8 +128,8 @@ WAB was invented by Seth Burn and made popular by Bart Torvik, who taught it to 
 
 **Q: What code and data can calculate WAB?**
 
-[Python code to estimate WAB](/Estimate_WAB.py) (Updated May 2026)\
-(Input & output are coming soon around December 2026.)
+[Python code to estimate WAB](/Estimate_WAB.py) (Updated December 2026)\
+(Input & output are coming soon in December 2026.)
 
 **Q: How is WAB calculated?**
 
