@@ -1,22 +1,19 @@
 import pandas as pd
 from sklearn import linear_model
 
-season = 2026
+season = 2027
 
 # Input the games and find the most recent date
 try:
     games = pd.read_csv(f'ncaab_stats_input_{season}.csv')
     # Subset to games by Selection Sunday
-    # games = games[games['date'] <= '2025-03-16']
+    # games = games[games['date'] <= '2027-03-14']
     maxdate = games['date'].max()
 except:
     maxdate = str(season)
     
 # Input the official NET and WAB
-realnet = pd.read_table('actual_net.txt')
-
-# Subset to games before a certain date
-games = games[games['date'] <= '2026-03-15']
+net_stats = pd.read_csv(f'estimated_net_output_{season}.csv')
 
 # Calculate efficiency for every game
 games['off_eff'] = 100 * games['points'] / (games['fga'] - games['orb'] + games['tov'] + 0.475 * games['fta'])
@@ -45,26 +42,26 @@ wab_stats['pythag'] = (wab_stats['off_eff'] ** 11.5) / ((wab_stats['off_eff'] **
 # Rank by strength
 wab_stats['pythag_rank'] = wab_stats['pythag'].rank(ascending=False, method='min').astype(int)
 
-# Merge the official NET rankings
-wab_stats = wab_stats.merge(realnet[['Team', 'NET Rank']], left_on='team', right_on='Team', how='left').drop(columns=['Team'])
+# Merge the NET estimate
+wab_stats = wab_stats.merge(net_stats[['team', 'estimated_net']])
 
 # Team strengths must be put in order of the NET rankings
 wab_stats = wab_stats.merge(
     wab_stats[['pythag_rank', 'off_eff', 'def_eff']], 
     how='left', 
-    left_on='NET Rank', 
+    left_on='estimated_net', 
     right_on='pythag_rank', 
     suffixes=('', '_rerank')
 ).drop(columns='pythag_rank_rerank')
 
-# Define the bubble strength as the pythag of the 45th-strongest team
+# Define the bubble strength as the pythag of the 55th-strongest team
 wab_stats = wab_stats.assign(
-    pythag_bubble = wab_stats.loc[wab_stats['pythag_rank'] == 45, 'pythag'].values[0]
+    pythag_bubble = wab_stats.loc[wab_stats['pythag_rank'] == 55, 'pythag'].values[0]
 )
 
 # For each game, get the offensive and defensive numbers for the opponent and the bubble team
 gamewab = games[['team', 'opponent', 'date', 'hca', 'points', 'opp_points']].merge(
-    wab_stats[['team', 'off_eff_rerank', 'def_eff_rerank', 'pythag_bubble', 'NET Rank']],
+    wab_stats[['team', 'off_eff_rerank', 'def_eff_rerank', 'pythag_bubble', 'estimated_net']],
     left_on='opponent', right_on='team').drop('team_y', axis=1).rename(columns={'team_x': 'team'})
 
 # For home games, assume the hypothetical bubble team will play better and the opponent will play worse
@@ -86,17 +83,20 @@ gamewab['game_wab'] = (gamewab['pythag_rerank'] * (1 - gamewab['pythag_bubble'])
 gamewab.loc[gamewab['points'] < gamewab['opp_points'], 'game_wab'] -= 1
 
 # Sum the values by team
-wab_results = gamewab.groupby('team')['game_wab'].sum().reset_index().rename(columns={'game_wab': 'Est_WAB'})
+wab_results = gamewab.groupby('team')['game_wab'].sum().reset_index().rename(columns={'game_wab': 'estimated_wab'})
 
-# Compare the calculated results to the NCAA's WAB
-wab_results = wab_results.merge(realnet[['Team', 'WAB']], how='left', left_on='team', right_on='Team').drop('Team', axis=1)
-wab_results['WAB_diff'] = wab_results['Est_WAB'] - wab_results['WAB']
+wab_results['estimated_wab_rank'] = wab_results['estimated_wab'].rank(ascending=False, method='min')
+wab_results.sort_values(by='estimated_wab_rank', inplace=True)
 
 # Round to 0.001
-wab_results[['Est_WAB', 'WAB_diff']] = wab_results[['Est_WAB', 'WAB_diff']].round(3)
+wab_results[['estimated_wab']] = wab_results[['estimated_wab']].round(3)
 
-# Export results with estimated vs. actual WAB
-wab_results.to_csv(f'estimated_wab_output_{season}.csv', index=False)
+wab_results['estimated_wab_rank'] = wab_results['estimated_wab_rank'].astype(int)
+# Put the estimated rank first
+wab_results.insert(0, 'estimated_wab_rank', wab_results.pop('estimated_wab_rank'))
+
+# Export results with estimated WAB
+wab_results.to_csv(f'estimated_wab_output_{season}.csv', index=False, float_format='%.3f')
 
 # Preparing a report of WAB impact per game, sort by team and date
 game_impact_wab = gamewab.sort_values(by=['team', 'date'])
@@ -109,22 +109,19 @@ game_impact_wab['description'] = game_impact_wab.apply(
     lambda x: (
         outcome := f"{'Away' if x['hca'] == -1 else 'Home' if x['hca'] == 1 else 'Neutral'} "
                    f"{'win' if x['points'] > x['opp_points'] else 'loss'}",
-        f"{x['date']}  {outcome + ' ' * (12 - len(outcome))} {'#' + str(x['NET Rank']):>4} {x['opponent']:<19} {x['game_wab']:>6.3f} {x['cum_game_wab']:>7.3f}"
+        f"{x['date']}  {outcome + ' ' * (12 - len(outcome))} {'#' + str(x['estimated_net']):>4} {x['opponent']:<19} {x['game_wab']:>6.3f} {x['cum_game_wab']:>7.3f}"
     )[1], axis=1
 )
 
-# Add the actual WAB values for comparison
-game_impact_wab = game_impact_wab.merge(realnet[['Team', 'WAB']], how='left', left_on='team', right_on='Team').drop('Team', axis=1)
-
 # Generate a text file with a report of WAB impact per game
 with open(f'game_impact_wab_{season}.txt', 'w') as f:
+    f.write(f'Games through {maxdate}\n')
     f.write('----------------------------------------------------------------\n')
     for team, group in game_impact_wab.groupby('team'):
-        f.write(f"{season} Estimated WAB - {team}\n")
+        twab = wab_results[wab_results['team'] == team].iloc[0]
+        f.write(f"{team} - Estimated WAB of {twab['estimated_wab']:.3f} (#{twab['estimated_wab_rank']})\n")
         f.write("Date:       Result:           Opponent:           Value:    Sum:\n")
         for desc in group['description']:
             f.write(f"{desc}\n")
-        wab_str = f"{group['WAB'].iloc[0]:.2f}"
-        spaces = ' ' * (62 - len("Actual NCAA WAB through {maxdate}:") - len(wab_str))
-        f.write(f"Actual NCAA WAB through {maxdate}:{spaces}{wab_str}\n")
+        wab_str = f"{group['estimated_net'].iloc[0]:.2f}"
         f.write('----------------------------------------------------------------\n')
