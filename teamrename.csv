@@ -277,9 +277,9 @@ Hamline,Hamline
 Hampton,Hampton
 Hartford,Hartford
 Harvard,Harvard
+Hawai`i,Hawaii
 Hawaii,Hawaii
 Hawai'i,Hawaii
-Hawai`i,Hawaii
 High Point,High Point
 High Pt,High Point
 Hofstra,Hofstra
@@ -328,18 +328,17 @@ Kansas St,Kansas St.
 Kansas St.,Kansas St.
 Kansas State,Kansas St.
 Kennesaw,Kennesaw St.
+Kennesaw St,Kennesaw St.
 Kennesaw St.,Kennesaw St.
 Kennesaw State,Kennesaw St.
-Kennesaw St,Kennesaw St.
 Kent,Kent St.
+Kent St,Kent St.
 Kent St.,Kent St.
 Kent State,Kent St.
-Kent St,Kent St.
 Kentucky,Kentucky
 Kentucky Wesleyan,Kentucky Wesleyan
 La Salle,La Salle
 Lafayette,Lafayette
-Louisiana-Lafayette,Louisiana
 Lamar,Lamar University
 Lamar University,Lamar University
 Lawrence,Lawrence
@@ -366,6 +365,7 @@ Long Beach State,Long Beach St.
 Longwood,Longwood
 Louisiana,Louisiana
 Louisiana Lafayette,Louisiana
+Louisiana-Lafayette,Louisiana
 LA Tech,Louisiana Tech
 Louisiana Tech,Louisiana Tech
 Louisville,Louisville
@@ -377,6 +377,8 @@ Loyola Maryland,Loyola Maryland
 Loyola MD,Loyola Maryland
 Louisiana State,LSU
 LSU,LSU
+LSU New Orleans,LSU New Orleans
+New Orleans,LSU New Orleans
 Maine,Maine
 Manhattan,Manhattan
 Marist,Marist
@@ -410,8 +412,8 @@ Michigan State,Michigan St.
 Mid Tennessee,Middle Tenn.
 Middle Tenn.,Middle Tenn.
 Middle Tennessee,Middle Tenn.
-MTSU,Middle Tenn.
 Middle Tennessee St,Middle Tenn.
+MTSU,Middle Tenn.
 Milwaukee,Milwaukee
 WI Milwaukee,Milwaukee
 Wisconsin-Milwaukee,Milwaukee
@@ -468,9 +470,9 @@ North Carolina Central,N.C. Central
 Navy,Navy
 N.C. State,NC State
 NC State,NC State
+North Carolina St,NC State
 North Carolina St.,NC State
 North Carolina State,NC State
-North Carolina St,NC State
 Nebraska,Nebraska
 Nevada,Nevada
 New Hampshire,New Hampshire
@@ -480,8 +482,6 @@ New Mexico,New Mexico
 New Mexico St,New Mexico St.
 New Mexico St.,New Mexico St.
 New Mexico State,New Mexico St.
-New Orleans,New Orleans
-LSU New Orleans,New Orleans
 Niagara,Niagara
 Nicholls,Nicholls
 Nicholls St,Nicholls
@@ -569,6 +569,7 @@ Portland St,Portland St.
 Portland St.,Portland St.
 Portland State,Portland St.
 Prairie View,Prairie View
+Prairie View A&amp;M,Prairie View
 Prairie View A&M,Prairie View
 PV A&M,Prairie View
 Prairie View A&amp;M,Prairie View
@@ -684,9 +685,9 @@ SE Louisiana,Southeastern La.
 Southeastern LA,Southeastern La.
 Southeastern La.,Southeastern La.
 Southeastern Louisiana,Southeastern La.
+Southern Cal,Southern California
 Southern California,Southern California
 USC,Southern California
-Southern Cal,Southern California
 S Illinois,Southern Ill.
 S. Illinois,Southern Ill.
 Southern Ill.,Southern Ill.
