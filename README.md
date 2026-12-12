@@ -4,7 +4,7 @@ College basketball analysis with a focus on the NET, WAB, and making cool graphs
 
 ## NET Estimates 2027
 
-![NET Projection 2027](/2027/NETprojection_2027.png)
+![Scatter Plot - ACC](/2027/netscatter/Scatter_Top100.png)
 
 ### Introduction
 
@@ -98,6 +98,10 @@ You wouldn't call Iowa State a top 10 team because it had a worse result than Te
 The NET is 80% a strength metric and 20% a resume metric. Imagine a team that loses by 1 at Duke, loses by 1 at Houston, and loses by 1 at Kansas. A strength metric would say "They're good because most teams would lose by more." A resume metric would say "They're bad because they went 0-3." Both are right, but a strength metric is best for predicting who wins the next game and a resume metric is best for judging results. I kind of hate how the NET combines these methods, but since it's 80% a strength metric, I can see the logic where the selection committee doesn't care if you **are** a top-30 NET team but they are impressed if you **beat** a top-30 NET team. (But in my opinion, all top-35 NET teams that didn't make the tournament were robbed.)
 
 **Q: How accurate are these calculations?**
+
+For the 2026-27 season:
+
+* For the first NET release ([see image created December 6](/2027/NETprojection_2027.png)): 130 of 365 teams had exactly the right rank, 324/365 were within 2 spots, and 359/365 were within 5 spots. In the NET top 100, 48 of 100 teams had exactly the right rank, 94/100 were within 2 spots, and 98/100 were within 5 spots. (After stat corrections like 5 neutral site adjustments: 167 of 365 teams had exactly the right rank, 338/365 were within 2 spots, and 363/365 were within 5 spots. In the NET top 100, 61 of 100 teams had exactly the right rank, 97/100 were within 2 spots, and 100/100 were within 5 spots.)
 
 For the 2025-26 season (old formula):
 
