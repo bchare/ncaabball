@@ -1,366 +1,366 @@
 estimated_wab_rank,team,estimated_wab
-1,Houston,3.999
-2,Indiana,3.887
-3,Arizona,3.750
-4,LSU,3.599
-5,Illinois,3.390
-6,Texas,3.276
-7,Florida,3.147
-8,Kansas,3.056
-9,Southern California,3.016
-10,Virginia,2.896
-11,Michigan St.,2.869
-12,Duke,2.867
-13,Vanderbilt,2.722
-14,West Virginia,2.499
-15,Pittsburgh,2.356
-16,Texas A&M,2.328
-17,St. John's (NY),2.285
-18,Ole Miss,2.270
-19,UCLA,2.170
-20,Nebraska,2.044
-21,Creighton,1.956
-22,Seton Hall,1.915
-23,Utah St.,1.741
-24,TCU,1.484
-25,Louisville,1.431
-26,Texas Tech,1.414
-27,San Diego St.,1.413
-28,High Point,1.350
-29,Kentucky,1.347
-30,SMU,1.298
-31,Grand Canyon,1.281
-32,UConn,1.225
-33,Notre Dame,1.176
-34,Cincinnati,1.131
-35,Virginia Tech,0.987
-36,Miami (FL),0.919
-37,Alabama,0.906
-38,Tennessee,0.835
-39,BYU,0.817
-40,Syracuse,0.816
-41,Oregon St.,0.784
-42,Iowa St.,0.691
-43,Murray St.,0.690
-44,Oklahoma St.,0.637
-45,Baylor,0.521
-46,South Carolina,0.520
-47,Xavier,0.483
-48,Minnesota,0.470
-49,Memphis,0.378
-50,Iowa,0.343
-51,California,0.329
-52,Saint Mary's (CA),0.318
-53,Nevada,0.302
-54,New Mexico,0.165
-55,Arkansas,0.124
-56,Central Ark.,0.070
-57,Gonzaga,0.050
-58,Tennessee Tech,-0.019
-59,George Washington,-0.044
-60,Wake Forest,-0.153
-61,UC Santa Barbara,-0.154
-62,Michigan,-0.187
-63,North Carolina,-0.191
-64,Wichita St.,-0.198
-65,Georgia,-0.201
-66,Marquette,-0.214
-67,Villanova,-0.258
-68,Texas St.,-0.281
-69,UNCW,-0.297
-70,Arizona St.,-0.412
-71,Charlotte,-0.418
-72,Mississippi St.,-0.432
-73,NC State,-0.474
-74,Penn St.,-0.483
-75,Fordham,-0.571
-76,Rutgers,-0.573
-77,Providence,-0.610
-78,Florida St.,-0.646
-79,VCU,-0.649
-80,Missouri,-0.661
-81,Miami (OH),-0.663
-82,McNeese,-0.669
-83,Ohio St.,-0.679
-84,Auburn,-0.732
-85,Oregon,-0.760
-86,DePaul,-0.810
-87,Boston College,-0.814
-88,George Mason,-0.830
-89,Saint Joseph's,-0.931
-90,Oklahoma,-0.948
-91,Georgetown,-0.984
-92,Western Ky.,-1.063
-93,Cal St. Fullerton,-1.099
-94,Wisconsin,-1.116
-95,Davidson,-1.145
-96,Saint Louis,-1.180
-97,Rhode Island,-1.220
-98,San Diego,-1.305
-99,Tulsa,-1.341
-100,UC Irvine,-1.441
-101,Furman,-1.466
-102,Tennessee St.,-1.474
-103,Old Dominion,-1.479
-104,Wyoming,-1.517
-105,Purdue,-1.524
-106,Boise St.,-1.552
-107,Santa Clara,-1.568
-108,Kennesaw St.,-1.688
-109,Siena,-1.715
-110,Kent St.,-1.726
-111,Arkansas St.,-1.746
-112,Stanford,-1.783
-113,Colorado St.,-1.807
-114,FDU,-1.813
-115,Butler,-1.949
-116,Stony Brook,-1.959
-117,Ohio,-2.037
-118,Seattle U,-2.138
-119,UNLV,-2.169
-120,NIU,-2.184
-121,James Madison,-2.205
-122,Western Mich.,-2.210
-123,Akron,-2.225
-124,UCF,-2.265
-125,Sam Houston,-2.299
-126,Washington,-2.308
-127,App State,-2.319
-128,Penn,-2.330
-129,Liberty,-2.450
-130,Houston Christian,-2.453
-131,Montana St.,-2.463
-132,Kansas St.,-2.497
-133,Maryland,-2.501
-134,William & Mary,-2.543
-135,UIC,-2.562
-136,South Fla.,-2.566
-137,Middle Tenn.,-2.574
-138,Columbia,-2.582
-139,Portland St.,-2.644
-140,FIU,-2.718
-141,Valparaiso,-2.750
-142,Rice,-2.768
-143,Louisiana Tech,-2.777
-144,Fairfield,-2.780
-145,Delaware,-2.798
-146,Youngstown St.,-2.810
-147,Oral Roberts,-2.846
-148,Grambling,-2.858
-149,Tarleton St.,-2.861
-150,North Florida,-2.883
-151,Pepperdine,-2.890
-152,Boston U.,-2.968
-153,St. Bonaventure,-3.023
-154,Colorado,-3.034
-155,Clemson,-3.055
-156,Loyola Chicago,-3.068
-157,Richmond,-3.069
-158,La Salle,-3.077
-159,Wright St.,-3.097
-160,Hawaii,-3.119
-161,CSU Bakersfield,-3.128
-162,Georgia Tech,-3.137
-163,UTEP,-3.143
-164,Queens (NC),-3.149
-165,San Francisco,-3.151
-166,Eastern Mich.,-3.243
-167,Evansville,-3.276
-168,ETSU,-3.286
-169,Illinois St.,-3.290
-170,American,-3.290
-171,Northwestern,-3.326
-172,Elon,-3.328
-173,A&M-Corpus Christi,-3.419
-174,Mercer,-3.420
-175,Northern Ariz.,-3.434
-176,Utah Valley,-3.435
-177,North Texas,-3.440
-178,South Dakota St.,-3.442
-179,Colgate,-3.503
-180,Drexel,-3.526
-181,Coastal Carolina,-3.531
-182,Massachusetts,-3.554
-183,Belmont,-3.554
-184,Yale,-3.555
-185,Towson,-3.603
-186,SFA,-3.648
-187,Cornell,-3.663
-188,UC Davis,-3.673
-189,Princeton,-3.674
-190,Chattanooga,-3.688
-191,Bellarmine,-3.706
-192,Southeastern La.,-3.725
-193,Col. of Charleston,-3.726
-194,Pacific,-3.755
-195,Samford,-3.760
-196,San Jose St.,-3.766
-197,Mercyhurst,-3.767
-198,Northwestern St.,-3.775
-199,CSUN,-3.793
-200,Wagner,-3.804
-201,Campbell,-3.837
-202,Duquesne,-3.884
-203,Jacksonville St.,-3.889
-204,Cal Poly,-3.935
-205,Western Caro.,-3.937
-206,Alabama A&M,-3.947
-207,Bowling Green,-3.950
-208,Jackson St.,-3.967
-209,Utah Tech,-4.001
-210,Toledo,-4.060
-211,Fla. Atlantic,-4.079
-212,Drake,-4.103
-213,Fresno St.,-4.128
-214,Air Force,-4.221
-215,UC San Diego,-4.232
-216,Southern Ill.,-4.237
-217,Marshall,-4.239
-218,Cleveland St.,-4.258
-219,VMI,-4.259
-220,Northern Ky.,-4.271
-221,Longwood,-4.272
-222,N.C. A&T,-4.293
-223,Stonehill,-4.343
-224,Alabama St.,-4.374
-225,Montana,-4.383
-226,Prairie View,-4.421
-227,UT Arlington,-4.443
-228,UTRGV,-4.447
-229,North Ala.,-4.470
-230,Utah,-4.470
-231,Presbyterian,-4.478
-232,IU Indy,-4.501
-233,Bethune-Cookman,-4.516
-234,UT Martin,-4.530
-235,Binghamton,-4.537
-236,Lehigh,-4.670
-237,Temple,-4.693
-238,Central Mich.,-4.698
-239,Northern Colo.,-4.728
-240,Dayton,-4.762
-241,Long Beach St.,-4.770
-242,Lamar University,-4.802
-243,Tulane,-4.861
-244,Dartmouth,-4.893
-245,UNI,-4.913
-246,New Mexico St.,-4.931
-247,UMass Lowell,-4.935
-248,Niagara,-4.938
-249,West Ga.,-4.962
-250,Southern U.,-4.995
-251,Abilene Christian,-5.007
-252,Northeastern,-5.020
-253,Buffalo,-5.069
-254,Manhattan,-5.079
-255,Purdue Fort Wayne,-5.099
-256,Central Conn. St.,-5.205
-257,Radford,-5.209
-258,South Alabama,-5.224
-259,UMBC,-5.247
-260,California Baptist,-5.275
-261,UAB,-5.279
-262,Wofford,-5.293
-263,Southern Miss.,-5.299
-264,Stetson,-5.317
-265,UTSA,-5.321
-266,North Dakota,-5.353
-267,Jacksonville,-5.384
-268,St. Thomas (MN),-5.388
-269,Charleston So.,-5.407
-270,Eastern Wash.,-5.469
-271,Weber St.,-5.501
-272,Missouri St.,-5.516
-273,Merrimack,-5.541
-274,Idaho,-5.546
-275,Washington St.,-5.550
-276,Bryant,-5.555
-277,UC Riverside,-5.557
-278,New Haven,-5.564
-279,Iona,-5.576
-280,Howard,-5.583
-281,Morehead St.,-5.648
-282,Marist,-5.653
-283,New Hampshire,-5.654
-284,Kansas City,-5.658
-285,Sacramento St.,-5.712
-286,The Citadel,-5.730
-287,Navy,-5.776
-288,Hofstra,-5.785
-289,Omaha,-5.809
-290,Mississippi Val.,-5.821
-291,Southeast Mo. St.,-5.885
-292,Austin Peay,-5.895
-293,Ball St.,-5.942
-294,Detroit Mercy,-5.982
-295,Texas Southern,-6.035
-296,Green Bay,-6.036
-297,SIUE,-6.037
-298,Ark.-Pine Bluff,-6.037
-299,Eastern Ky.,-6.046
-300,ULM,-6.050
-301,Mount St. Mary's,-6.075
-302,Eastern Ill.,-6.127
-303,East Texas A&M,-6.149
-304,Army West Point,-6.197
-305,Louisiana,-6.243
-306,Little Rock,-6.262
-307,South Dakota,-6.267
-308,FGCU,-6.268
-309,UNC Greensboro,-6.327
-310,Troy,-6.330
-311,Gardner-Webb,-6.356
-312,Idaho St.,-6.357
-313,Indiana St.,-6.376
-314,Portland,-6.426
-315,Chicago St.,-6.494
-316,Lafayette,-6.517
-317,Denver,-6.556
-318,Delaware St.,-6.566
-319,Bucknell,-6.582
-320,Southern Ind.,-6.594
-321,Oakland,-6.608
-322,LMU (CA),-6.646
-323,Rider,-6.654
-324,Harvard,-6.675
-325,Quinnipiac,-6.702
-326,Lindenwood,-6.702
-327,Le Moyne,-6.704
-328,Loyola Maryland,-6.741
-329,Milwaukee,-6.851
-330,Saint Peter's,-6.900
-331,LSU New Orleans,-6.905
-332,Hampton,-7.084
-333,Georgia St.,-7.120
-334,East Carolina,-7.133
-335,Brown,-7.255
-336,Alcorn,-7.266
-337,LIU,-7.301
-338,Southern Utah,-7.308
-339,South Carolina St.,-7.395
-340,Canisius,-7.403
-341,Sacred Heart,-7.408
-342,UIW,-7.632
-343,Lipscomb,-7.697
-344,N.C. Central,-7.701
-345,Bradley,-7.730
-346,USC Upstate,-7.795
-347,Coppin St.,-7.880
-348,Nicholls,-7.897
-349,Morgan St.,-7.919
-350,Western Ill.,-8.042
-351,Winthrop,-8.066
-352,Maine,-8.140
-353,Robert Morris,-8.157
-354,Vermont,-8.300
-355,UNC Asheville,-8.324
-356,NJIT,-8.356
-357,Holy Cross,-8.363
-358,Monmouth,-8.473
-359,North Dakota St.,-8.567
-360,Ga. Southern,-8.716
-361,Norfolk St.,-8.743
-362,Florida A&M,-9.229
-363,UAlbany,-9.244
-364,West Florida,-9.912
-365,UMES,-10.175
+1,Houston,3.933
+2,Indiana,3.899
+3,Arizona,3.652
+4,LSU,3.588
+5,Illinois,3.286
+6,Texas,3.220
+7,Florida,3.081
+8,Southern California,3.060
+9,Kansas,2.928
+10,Duke,2.821
+11,Virginia,2.756
+12,Michigan St.,2.722
+13,Vanderbilt,2.712
+14,West Virginia,2.393
+15,Ole Miss,2.309
+16,Texas A&M,2.301
+17,Pittsburgh,2.214
+18,St. John's (NY),2.185
+19,UCLA,2.049
+20,Seton Hall,1.933
+21,Nebraska,1.874
+22,Utah St.,1.742
+23,SMU,1.478
+24,TCU,1.463
+25,Creighton,1.430
+26,Texas Tech,1.403
+27,San Diego St.,1.361
+28,Grand Canyon,1.309
+29,Louisville,1.301
+30,High Point,1.291
+31,Kentucky,1.247
+32,Notre Dame,1.142
+33,UConn,1.117
+34,Cincinnati,1.039
+35,Miami (FL),0.894
+36,Virginia Tech,0.880
+37,Alabama,0.835
+38,Xavier,0.812
+39,Oregon St.,0.763
+40,BYU,0.759
+41,Syracuse,0.724
+42,Tennessee,0.716
+43,Iowa St.,0.712
+44,Murray St.,0.669
+45,Oklahoma St.,0.537
+46,Baylor,0.501
+47,South Carolina,0.472
+48,Minnesota,0.400
+49,California,0.336
+50,Saint Mary's (CA),0.240
+51,Iowa,0.234
+52,Memphis,0.225
+53,Arkansas,0.103
+54,Nevada,0.083
+55,Central Ark.,0.079
+56,New Mexico,0.078
+57,Tennessee Tech,-0.014
+58,Villanova,-0.041
+59,Gonzaga,-0.073
+60,Wake Forest,-0.120
+61,George Washington,-0.219
+62,Marquette,-0.222
+63,Wichita St.,-0.261
+64,Michigan,-0.287
+65,Texas St.,-0.305
+66,UNCW,-0.309
+67,Georgia,-0.320
+68,North Carolina,-0.351
+69,Charlotte,-0.434
+70,Mississippi St.,-0.464
+71,Arizona St.,-0.473
+72,NC State,-0.531
+73,Fordham,-0.590
+74,Miami (OH),-0.602
+75,Rutgers,-0.627
+76,Florida St.,-0.630
+77,McNeese,-0.689
+78,VCU,-0.705
+79,Missouri,-0.752
+80,Saint Joseph's,-0.764
+81,Ohio St.,-0.770
+82,Auburn,-0.782
+83,DePaul,-0.857
+84,Oregon,-0.871
+85,Boston College,-0.875
+86,George Mason,-0.883
+87,Georgetown,-1.073
+88,Western Ky.,-1.074
+89,Davidson,-1.089
+90,UC Santa Barbara,-1.090
+91,Cal St. Fullerton,-1.105
+92,Providence,-1.133
+93,Wisconsin,-1.181
+94,Rhode Island,-1.187
+95,Saint Louis,-1.208
+96,San Diego,-1.272
+97,Penn St.,-1.313
+98,Oklahoma,-1.315
+99,Tulsa,-1.406
+100,UC Irvine,-1.457
+101,Old Dominion,-1.519
+102,Tennessee St.,-1.531
+103,Boise St.,-1.622
+104,Purdue,-1.642
+105,Santa Clara,-1.667
+106,Kennesaw St.,-1.707
+107,Stanford,-1.719
+108,Siena,-1.774
+109,Arkansas St.,-1.832
+110,Kent St.,-1.848
+111,Colorado St.,-1.907
+112,FDU,-1.986
+113,Butler,-2.039
+114,UNLV,-2.068
+115,Ohio,-2.103
+116,Seattle U,-2.104
+117,UCF,-2.217
+118,NIU,-2.217
+119,Akron,-2.271
+120,Penn,-2.308
+121,Furman,-2.351
+122,Western Mich.,-2.374
+123,Washington,-2.393
+124,James Madison,-2.397
+125,App State,-2.402
+126,Sam Houston,-2.474
+127,Wyoming,-2.496
+128,Montana St.,-2.498
+129,South Fla.,-2.513
+130,Liberty,-2.528
+131,Maryland,-2.543
+132,William & Mary,-2.611
+133,Middle Tenn.,-2.619
+134,Columbia,-2.621
+135,Kansas St.,-2.627
+136,FIU,-2.642
+137,UIC,-2.671
+138,Houston Christian,-2.701
+139,Portland St.,-2.734
+140,Valparaiso,-2.740
+141,Louisiana Tech,-2.778
+142,Fairfield,-2.789
+143,Oral Roberts,-2.839
+144,Tarleton St.,-2.889
+145,North Florida,-2.914
+146,Youngstown St.,-2.918
+147,Delaware,-2.921
+148,Grambling,-2.940
+149,Boston U.,-2.958
+150,Colorado,-3.016
+151,Stony Brook,-3.021
+152,Pepperdine,-3.050
+153,St. Bonaventure,-3.078
+154,Clemson,-3.084
+155,UTEP,-3.108
+156,Loyola Chicago,-3.109
+157,Richmond,-3.109
+158,Hawaii,-3.114
+159,San Francisco,-3.165
+160,Georgia Tech,-3.165
+161,ETSU,-3.174
+162,Queens (NC),-3.200
+163,Eastern Mich.,-3.239
+164,La Salle,-3.328
+165,Illinois St.,-3.389
+166,South Dakota St.,-3.430
+167,Northwestern,-3.444
+168,North Texas,-3.470
+169,Utah Valley,-3.475
+170,A&M-Corpus Christi,-3.487
+171,Northern Ariz.,-3.548
+172,Drexel,-3.577
+173,SFA,-3.649
+174,Massachusetts,-3.662
+175,Belmont,-3.676
+176,Cornell,-3.677
+177,Yale,-3.694
+178,Pacific,-3.744
+179,Samford,-3.753
+180,San Jose St.,-3.755
+181,CSUN,-3.756
+182,Wright St.,-3.776
+183,Bellarmine,-3.785
+184,Southeastern La.,-3.791
+185,Northwestern St.,-3.816
+186,Rice,-3.818
+187,Campbell,-3.855
+188,Mercyhurst,-3.869
+189,Jacksonville St.,-3.891
+190,Fresno St.,-3.907
+191,Mercer,-3.940
+192,CSU Bakersfield,-3.968
+193,Wagner,-3.973
+194,Western Caro.,-3.999
+195,Duquesne,-4.001
+196,Bowling Green,-4.002
+197,Drake,-4.056
+198,Toledo,-4.073
+199,Utah Tech,-4.087
+200,Fla. Atlantic,-4.177
+201,Evansville,-4.179
+202,Air Force,-4.243
+203,VMI,-4.251
+204,American,-4.255
+205,Cleveland St.,-4.263
+206,UC Davis,-4.264
+207,Towson,-4.269
+208,Northern Ky.,-4.294
+209,Marshall,-4.323
+210,Colgate,-4.339
+211,Alabama A&M,-4.342
+212,Elon,-4.350
+213,Montana,-4.414
+214,Coastal Carolina,-4.416
+215,UTRGV,-4.447
+216,Prairie View,-4.452
+217,UT Arlington,-4.477
+218,IU Indy,-4.532
+219,Utah,-4.539
+220,North Ala.,-4.554
+221,Col. of Charleston,-4.573
+222,Temple,-4.641
+223,Princeton,-4.677
+224,Northern Colo.,-4.732
+225,Chattanooga,-4.746
+226,Cal Poly,-4.757
+227,Binghamton,-4.770
+228,Dayton,-4.821
+229,Lamar University,-4.840
+230,Jackson St.,-4.898
+231,Dartmouth,-4.900
+232,Abilene Christian,-4.961
+233,Southern U.,-4.962
+234,Presbyterian,-4.966
+235,UNI,-4.970
+236,New Mexico St.,-4.980
+237,Niagara,-5.007
+238,Stonehill,-5.017
+239,N.C. A&T,-5.018
+240,West Ga.,-5.022
+241,Lehigh,-5.083
+242,UC San Diego,-5.103
+243,Bethune-Cookman,-5.114
+244,UT Martin,-5.116
+245,UMass Lowell,-5.121
+246,South Alabama,-5.127
+247,Manhattan,-5.144
+248,Southern Ill.,-5.149
+249,Central Mich.,-5.169
+250,Central Conn. St.,-5.191
+251,Longwood,-5.242
+252,Alabama St.,-5.250
+253,Radford,-5.274
+254,California Baptist,-5.287
+255,UTSA,-5.289
+256,UAB,-5.382
+257,Jacksonville,-5.392
+258,Stetson,-5.427
+259,Southern Miss.,-5.547
+260,Idaho,-5.576
+261,Missouri St.,-5.586
+262,Merrimack,-5.591
+263,Purdue Fort Wayne,-5.604
+264,Washington St.,-5.609
+265,Howard,-5.623
+266,Iona,-5.641
+267,Tulane,-5.643
+268,UC Riverside,-5.648
+269,Weber St.,-5.650
+270,Northeastern,-5.656
+271,New Haven,-5.737
+272,Kansas City,-5.747
+273,Morehead St.,-5.753
+274,UMBC,-5.758
+275,The Citadel,-5.774
+276,Long Beach St.,-5.782
+277,Navy,-5.800
+278,Texas Southern,-5.824
+279,Omaha,-5.844
+280,Hofstra,-5.880
+281,North Dakota,-5.898
+282,Buffalo,-5.919
+283,Southeast Mo. St.,-5.932
+284,Marist,-5.976
+285,Detroit Mercy,-5.986
+286,Ball St.,-6.012
+287,ULM,-6.026
+288,Austin Peay,-6.047
+289,SIUE,-6.083
+290,Mount St. Mary's,-6.087
+291,Ark.-Pine Bluff,-6.099
+292,St. Thomas (MN),-6.121
+293,Eastern Ky.,-6.122
+294,Eastern Ill.,-6.156
+295,Green Bay,-6.191
+296,Bryant,-6.222
+297,Army West Point,-6.223
+298,FGCU,-6.234
+299,East Texas A&M,-6.258
+300,South Dakota,-6.303
+301,Wofford,-6.311
+302,Louisiana,-6.359
+303,Troy,-6.370
+304,Mississippi Val.,-6.382
+305,Portland,-6.383
+306,Gardner-Webb,-6.394
+307,Charleston So.,-6.411
+308,LMU (CA),-6.470
+309,Idaho St.,-6.484
+310,UNC Greensboro,-6.491
+311,Eastern Wash.,-6.498
+312,Indiana St.,-6.527
+313,Lafayette,-6.550
+314,Southern Ind.,-6.604
+315,Delaware St.,-6.632
+316,Sacramento St.,-6.677
+317,Denver,-6.706
+318,Bucknell,-6.708
+319,Rider,-6.730
+320,New Hampshire,-6.731
+321,Quinnipiac,-6.732
+322,Lindenwood,-6.752
+323,Le Moyne,-6.762
+324,Little Rock,-6.794
+325,Loyola Maryland,-6.821
+326,Milwaukee,-6.926
+327,Saint Peter's,-6.935
+328,Oakland,-6.937
+329,LSU New Orleans,-6.940
+330,Chicago St.,-6.955
+331,Georgia St.,-7.165
+332,Hampton,-7.166
+333,East Carolina,-7.191
+334,Harvard,-7.199
+335,Brown,-7.222
+336,Alcorn,-7.377
+337,South Carolina St.,-7.440
+338,LIU,-7.648
+339,UIW,-7.680
+340,Sacred Heart,-7.723
+341,Bradley,-7.747
+342,Lipscomb,-7.799
+343,USC Upstate,-7.833
+344,Canisius,-7.902
+345,Nicholls,-7.960
+346,Western Ill.,-8.079
+347,Winthrop,-8.200
+348,Robert Morris,-8.207
+349,Maine,-8.240
+350,Southern Utah,-8.301
+351,N.C. Central,-8.314
+352,Vermont,-8.362
+353,Holy Cross,-8.377
+354,UNC Asheville,-8.379
+355,NJIT,-8.497
+356,Morgan St.,-8.576
+357,Monmouth,-8.601
+358,Coppin St.,-8.633
+359,Ga. Southern,-8.699
+360,Florida A&M,-9.283
+361,UAlbany,-9.319
+362,North Dakota St.,-9.519
+363,Norfolk St.,-9.691
+364,West Florida,-9.958
+365,UMES,-11.155
